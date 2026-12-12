@@ -19,7 +19,7 @@
 
   <text x="10" y="46" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace"
         font-size="32" font-weight="600" textLength="268.8" lengthAdjust="spacingAndGlyphs"
-        clip-path="url(#reveal)">hi, juan here.</text>
+        clip-path="url(#reveal)">Hola, soy Lu.</text>
 
   <rect class="cursor" x="10" y="17" width="3" height="36">
     <animate attributeName="x" calcMode="discrete" begin="0.5s" dur="2.25s" fill="freeze"
