@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Desarrolladora de Software Full-Stack</strong><br>
+  <strong>Analista en Sistemas</strong><br>
   Estudiante de Lic. en Sistemas de Información · Concepción del Uruguay, Argentina
 </p>
 
